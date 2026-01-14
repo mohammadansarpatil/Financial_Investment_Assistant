@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.coverage
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/*.log
+
+# Env
+.env
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Data artifacts (keep small sample data if needed)
+data/*.parquet
+data/processed*.parquet
+data/combined_history.parquet
+data/processed_history.parquet
+
+# If you want to version data, remove the above lines.

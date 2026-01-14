@@ -1,0 +1,15 @@
+streamlit
+fastapi
+uvicorn
+pandas
+numpy
+scipy
+matplotlib
+plotly
+yfinance
+requests
+pydantic
+tqdm
+python-dotenv
+pytest
+pytest-cov
